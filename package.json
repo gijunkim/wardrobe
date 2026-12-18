@@ -1,0 +1,26 @@
+{
+  "name": "wardrobe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first AI wardrobe gallery powered by OpenAI.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "vite preview",
+    "check": "npm run build",
+    "test": "node --test scripts/*.test.mjs",
+    "demo": "vite --mode demo --host 127.0.0.1 --port 5198 --strictPort"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.2.8",
+    "@phosphor-icons/react": "^2.1.10",
+    "@vitejs/plugin-react": "5.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "sax": "^1.6.0",
+    "sharp": "^0.35.6",
+    "vite": "6.4.6"
+  }
+}
